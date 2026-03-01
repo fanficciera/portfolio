@@ -1,0 +1,115 @@
+[
+    {
+        "title": "Terrace with green plants on night street",
+        "credit": "Photo by Aldiyar Seitkassymov",
+        "linkToAuthor": "https://www.pexels.com/photo/terrace-with-green-plants-on-night-street-3100835/",
+        "src": "terrace-window.jpg",
+        "alt": "Terrace outside shop window with green plants and pink tree on night street",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Aenyz Pinup",
+        "credit": "Illustration by Paz Campos",
+        "linkToAuthor": "https://www.pexels.com/photo/highway-covered-in-water-2524368/",
+        "src": "aenyz-pinup.png",
+        "alt": "Pinup of fictional character Aenyz",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Capybara Swimming",
+        "credit": "Client work for Fildi Game Studio",
+        "linkToAuthor": "https://www.pexels.com/photo/highway-covered-in-water-2524368/",
+        "src": "capybara-swimming.jpg",
+        "alt": "Illustration of Capybara swimming",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Lake Baikal",
+        "date": "October 20, 2020",
+        "credit": "Client work for Fildi Game Studio",
+        "linkToAuthor": "https://www.pexels.com/photo/highway-covered-in-water-2524368/",
+        "src": "lake-baikal.jpg",
+        "alt": "Digital painting of Lake Baikal",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Palau",
+        "credit": "Client work for Fildi Game Studio",
+        "linkToAuthor": "https://www.pexels.com/photo/brown-painted-wall-on-dim-light-1055613/",
+        "src": "palau.jpg",
+        "alt": "Digital painting of the Palau islands.",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Table Mountain",
+        "credit": "Photo by Jan Kopriva",
+        "linkToAuthor": "https://www.pexels.com/photo/light-streaks-3290601/",
+        "src": "table-mountain.jpg",
+        "alt": "Red light streaks across a street intersection at night",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Abstract architecture black and white boardwalk",
+        "credit": "Photo by Pixabay",
+        "linkToAuthor": "https://www.pexels.com/photo/abstract-architecture-black-and-white-boardwalk-262367/",
+        "src": "boardwalk.jpg",
+        "alt": "Abstract architecture black and white boardwalk with glass like floor",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Person holding glass mason jar with night sky background",
+        "credit": "Photo by Rakicevic Nenad",
+        "linkToAuthor": "https://www.pexels.com/photo/silhouette-of-person-holding-glass-mason-jar-1274260/",
+        "src": "glass-jar.jpg",
+        "alt": "Person holding glass mason jar with night sky background",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Fragment",
+        "credit": "When I Was Me (2021) - Quindrie Press",
+        "linkToAuthor": "https://www.pexels.com/photo/radio-city-music-hall-during-night-time-3700369/",
+        "src": "wheniwasme.jpg",
+        "alt": "Autobiographical Trans Comic",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "SALT",
+        "credit": "Written by Ella Watts. FEAST (2025) - Discord Comics",
+        "linkToAuthor": "https://www.pexels.com/photo/city-building-office-architecture-4850412/",
+        "src": "salt-cover.jpg",
+        "alt": "Cover of SALT",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Buildings during nighttime",
+        "credit": "Photo by Aleksandar Pasaric",
+        "linkToAuthor": "https://www.pexels.com/photo/photo-of-buildings-during-nighttime-2603464/",
+        "src": "interlude-page05.jpg",
+        "alt": "Buildings during nighttime with orange lighting and water below",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Water Droplet Digital Wallpaper",
+        "credit": "Photo by Sourav Mishra",
+        "linkToAuthor": "https://www.pexels.com/photo/water-droplet-digital-wallpaper-1100946/",
+        "src": "water-drop.jpg",
+        "alt": "Rain drop bursting water particles upwards into the air",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Man walking on the empty street",
+        "credit": "Photo by Marco Trinidad",
+        "linkToAuthor": "https://www.pexels.com/photo/photo-of-empty-road-during-daytime-3295140/",
+        "src": "empty-road.jpg",
+        "alt": "An empty road during daytime with fog in the background",
+        "imgDir": "/images/"
+    },
+    {
+        "title": "Gasoline station during nighttime",
+        "credit": "Photo by Artem Saranin",
+        "linkToAuthor": "https://www.pexels.com/photo/gasoline-station-during-nighttime-1453781/",
+        "src": "gas-station.jpg",
+        "alt": "Gasoline station during nighttime with glowing red roof lights",
+        "imgDir": "/images/"
+    }
+]
